@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "applicationId": "app.sofabrowser",
   "channel": "standard",
-  "latestVersionCode": 10303,
-  "latestVersionName": "1.3.3",
-  "minSupportedVersionCode": 10303,
+  "latestVersionCode": 10304,
+  "latestVersionName": "1.3.4",
+  "minSupportedVersionCode": 10304,
   "minAndroidSdk": 24,
-  "apkUrl": "https://tv-app-update.oss-cn-hangzhou.aliyuncs.com/sofa/releases/1.3.3/sofa-1.3.3-standard.apk",
-  "apkSize": 2394854,
-  "sha256": "1823da0cf5d4b77ab1a86b070c3d1bf674305b03a4e68ce695cdd2e5b991e601",
+  "apkUrl": "https://raw.githubusercontent.com/joey9909/sofa-update/main/sofa-1.3.4-standard.apk",
+  "apkSize": 2395066,
+  "sha256": "4a1f8b7d3083f0bfb882d6934782ca43bf4c2c5533d7e24782356ade46854b44",
   "releaseNotes": [
-    "接入国内 OSS 在线版本检查",
-    "支持最低版本限制、升级下载与安装校验",
-    "保留中文界面、快捷访问及当前指针优化"
+    "升级检查和 APK 下载切换到 GitHub 仓库",
+    "保留最低支持版本限制及安装包完整性、签名校验",
+    "保留中文界面、快捷访问和指针优化"
   ],
   "forceMessage": "当前版本已停止支持，请升级后继续使用"
 }
