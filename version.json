@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "applicationId": "app.sofabrowser",
   "channel": "standard",
-  "latestVersionCode": 10305,
-  "latestVersionName": "1.3.5",
-  "minSupportedVersionCode": 10305,
+  "latestVersionCode": 10306,
+  "latestVersionName": "1.3.6",
+  "minSupportedVersionCode": 10306,
   "minAndroidSdk": 24,
-  "apkUrl": "https://raw.githubusercontent.com/joey9909/sofa-update/main/sofa-1.3.5-standard.apk",
-  "apkSize": 2395066,
-  "sha256": "7df315188da3e90cd80f7f09ae946d2d3af61a10d131ca3dbd75b0e13f3a4bf1",
+  "apkUrl": "https://raw.githubusercontent.com/joey9909/sofa-update/main/sofa-1.3.6-standard.apk",
+  "apkSize": 2396450,
+  "sha256": "c6eed311fcde7c3e089cc113bd56e4848e05b0db44b6efa4f1ad67a36f457381",
   "releaseNotes": [
-    "发布 1.3.5，用于验证 GitHub 强制升级流程",
-    "沿用 1.3.4 签名，支持覆盖安装并保留数据"
+    "版本配置在后台校验，确认需要升级后显示居中弹窗",
+    "沿用相同签名，支持从 1.3.5 覆盖升级"
   ],
-  "forceMessage": "当前版本已停止支持，请升级到 1.3.5 后继续使用"
+  "forceMessage": "当前版本已停止支持，请升级到 1.3.6 后继续使用"
 }
